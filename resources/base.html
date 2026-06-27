@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <title>{appmark} Demo {reqpath}</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial,serif;
+            padding-bottom: 60px;
+        }
+
+        header {
+            background: #333;
+            color: white;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            min-height: 400px;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100vw
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container">
+        <nav>
+            <a href="/">Main</a>
+            <a href="/about/">About us</a>
+            <a href="/contact/">Contacts</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    {content}
+</main>
+
+<footer>
+    <div class="container">
+        &copy; {year} {appmark} Framework Demo Site
+    </div>
+</footer>
+</body>
+</html>
